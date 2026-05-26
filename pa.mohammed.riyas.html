@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kerala Ministry</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#edf5f2;
+font-family:Arial, sans-serif;
+}
+
+/* CUSTOM NAVBAR */
+
+.custom-navbar{
+width:92%;
+margin:20px auto;
+padding:14px 28px;
+
+background:rgba(11,61,46,0.92);
+backdrop-filter:blur(10px);
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* LOGO */
+
+.navbar-brand{
+font-size:30px;
+font-weight:bold;
+color:white !important;
+letter-spacing:1px;
+}
+
+/* NAV LINKS */
+
+.navbar-nav{
+margin-left:auto;
+gap:20px;
+}
+
+.nav-link{
+color:white !important;
+font-weight:500;
+position:relative;
+transition:0.3s;
+}
+
+/* HOVER UNDERLINE */
+
+.nav-link::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-4px;
+
+width:0%;
+height:2px;
+
+background:#ffd700;
+
+transition:0.3s;
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:#ffd700 !important;
+}
+
+
+.navbar-toggler{
+border:none;
+box-shadow:none !important;
+}
+img{
+display:block;
+margin:auto;
+
+width:500px;
+height:550px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h1{
+font-size:40px;
+font-weight:bold;
+color:#0b3d2e;
+
+line-height:1.2;
+
+text-align:center;
+
+text-shadow:2px 2px 8px rgba(0,0,0,0.15);
+
+margin-top:40px;
+
+}
+.description{
+width:80%;
+
+margin:30px auto;
+
+font-size:18px;
+
+line-height:2;
+
+color:#444;
+
+text-align:justify;
+
+background:#f8f9fa;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+KERALA MINISTRY
+</a>
+
+<button class="navbar-toggler" 
+type="button" 
+data-bs-toggle="collapse" 
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active" href="index.html">HOME</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="ministry.html">MINISTRY</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="contact.html">CONTACT</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<img src="pa mohamed riyas.jpg">
+<h1>
+P. A. Mohammed Riyas
+</h1>
+<p class="description">
+
+P. A. Mohammed Riyas is a political leader from Kerala known for his work in public administration and development-oriented governance. He has been active in Kerala politics and has held important responsibilities in the state government.
+
+He is widely associated with tourism development and public infrastructure projects in Kerala. His focus includes improving road connectivity, promoting tourism, and supporting modern development projects that help both citizens and visitors.
+
+As part of his role, he has worked on initiatives to upgrade transport systems, enhance tourist facilities, and improve public works across the state. His efforts aim to make Kerala more accessible, attractive, and development-focused while maintaining its natural beauty.
+
+He is also known for supporting youth involvement, modern planning, and technology-based improvements in governance.
+</p>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

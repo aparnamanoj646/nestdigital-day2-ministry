@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kerala Ministry</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#edf5f2;
+font-family:Arial, sans-serif;
+}
+
+/* CUSTOM NAVBAR */
+
+.custom-navbar{
+width:92%;
+margin:20px auto;
+padding:14px 28px;
+
+background:rgba(11,61,46,0.92);
+backdrop-filter:blur(10px);
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* LOGO */
+
+.navbar-brand{
+font-size:30px;
+font-weight:bold;
+color:white !important;
+letter-spacing:1px;
+}
+
+/* NAV LINKS */
+
+.navbar-nav{
+margin-left:auto;
+gap:20px;
+}
+
+.nav-link{
+color:white !important;
+font-weight:500;
+position:relative;
+transition:0.3s;
+}
+
+/* HOVER UNDERLINE */
+
+.nav-link::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-4px;
+
+width:0%;
+height:2px;
+
+background:#ffd700;
+
+transition:0.3s;
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:#ffd700 !important;
+}
+
+
+.navbar-toggler{
+border:none;
+box-shadow:none !important;
+}
+h1{
+font-size:60px;
+font-weight:bold;
+color:#0b3d2e;
+
+line-height:1.2;
+
+text-align:center;
+
+text-shadow:2px 2px 8px rgba(0,0,0,0.15);
+
+margin-top:40px;
+
+}
+.carousel-img{
+width:92%;
+height:600px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+margin-top:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+p{
+font-size:25px;
+
+color:#444;
+
+line-height:1.9;
+
+text-align:center;
+
+max-width:850px;
+
+margin:25px auto;
+
+padding:0 20px;
+}
+.btn{
+padding:12px 28px;
+
+font-size:16px;
+font-weight:bold;
+
+border:none;
+
+border-radius:35px;
+
+margin:15px 10px;
+
+transition:0.3s;
+}
+
+
+.btn-primary{
+background:#0b3d2e !important;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.btn-primary:hover{
+background:#145c45 !important;
+
+transform:translateY(-3px);
+}
+
+
+
+.btn-secondary{
+background:white !important;
+
+color:#0b3d2e !important;
+
+border:2px solid #0b3d2e !important;
+}
+
+.btn-secondary:hover{
+background:#0b3d2e !important;
+
+color:white !important;
+
+transform:translateY(-3px);
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+}
+
+body{
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+KERALA MINISTRY
+</a>
+
+<button class="navbar-toggler" 
+type="button" 
+data-bs-toggle="collapse" 
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active" href="index.html">HOME</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="ministry.html">MINISTRY</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="contact.html">CONTACT</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="keralapic1.jpg" class="d-block mx-auto carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="keralapic2.jpg" class="d-block mx-auto carousel-img">
+    </div>
+    <div class="carousel-item">
+      <img src="keralapic3.jpg" class="d-block mx-auto carousel-img">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<h1>
+Empowering Kerala Through Leadership & Innovation
+</h1>
+<p>
+Welcome to the Kerala Ministry Portal — a modern digital platform<br>
+showcasing Kerala’s leadership, development initiatives,<br>
+public welfare programs and governance with a creative experience.
+</p>
+<a href="ministry.html" class="btn btn-primary">EXPLORE MINISTRY</a>
+<a href="ministry.html" class="btn btn-primary">LEARN MORE</a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

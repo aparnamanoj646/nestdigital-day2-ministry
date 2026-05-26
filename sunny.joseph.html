@@ -1,0 +1,197 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kerala Ministry</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#edf5f2;
+font-family:Arial, sans-serif;
+}
+
+/* CUSTOM NAVBAR */
+
+.custom-navbar{
+width:92%;
+margin:20px auto;
+padding:14px 28px;
+
+background:rgba(11,61,46,0.92);
+backdrop-filter:blur(10px);
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* LOGO */
+
+.navbar-brand{
+font-size:30px;
+font-weight:bold;
+color:white !important;
+letter-spacing:1px;
+}
+
+/* NAV LINKS */
+
+.navbar-nav{
+margin-left:auto;
+gap:20px;
+}
+
+.nav-link{
+color:white !important;
+font-weight:500;
+position:relative;
+transition:0.3s;
+}
+
+/* HOVER UNDERLINE */
+
+.nav-link::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-4px;
+
+width:0%;
+height:2px;
+
+background:#ffd700;
+
+transition:0.3s;
+}
+
+.nav-link:hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:#ffd700 !important;
+}
+
+
+.navbar-toggler{
+border:none;
+box-shadow:none !important;
+}
+img{
+display:block;
+margin:auto;
+
+width:500px;
+height:550px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h1{
+font-size:40px;
+font-weight:bold;
+color:#0b3d2e;
+
+line-height:1.2;
+
+text-align:center;
+
+text-shadow:2px 2px 8px rgba(0,0,0,0.15);
+
+margin-top:40px;
+
+}
+.description{
+width:80%;
+
+margin:30px auto;
+
+font-size:18px;
+
+line-height:2;
+
+color:#444;
+
+text-align:justify;
+
+background:#f8f9fa;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+KERALA MINISTRY
+</a>
+
+<button class="navbar-toggler" 
+type="button" 
+data-bs-toggle="collapse" 
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active" href="index.html">HOME</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="ministry.html">MINISTRY</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="contact.html">CONTACT</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<img src="Sunny_Joseph01.jpg">
+<h1>
+Sunny Joseph
+</h1>
+<p class="description">
+
+Sunny Joseph is a political leader from Kerala known for his involvement in state politics and public service activities. He has been active in legislative work and focuses on development-oriented governance.
+
+He is associated with efforts in education, public welfare, and community development programs. His work mainly emphasizes improving basic facilities, supporting social development schemes, and addressing public needs in various regions of Kerala.
+
+Throughout his political career, he has participated in discussions related to education reform, infrastructure development, employment opportunities, and welfare initiatives. He is also known for representing public concerns and contributing to policy-level decisions.
+
+Sunny Joseph continues to play a role in Kerala’s political landscape by supporting development activities and working towards improving the quality of life of citizens.
+</p>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
